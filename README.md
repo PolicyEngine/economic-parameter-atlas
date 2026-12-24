@@ -1,5 +1,7 @@
 # Economic Parameter Atlas
 
+The current version lives at [policyengine.org/ai-beliefs](https://www.policyengine.org/ai-beliefs). This site's homepage redirects there; to view this older version locally, remove the redirect in `next.config.ts`.
+
 Interactive PolicyEngine-style viewer for elicited economic-parameter response distributions across frontier models.
 
 The app ships with a precomputed snapshot of the current elasticity panel and lets you:
